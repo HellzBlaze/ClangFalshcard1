@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Language Fundamentals</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #ecf0f1;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        .slide {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 800px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 1s ease-in-out;
+            border-left: 5px solid #3498db;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        h1 {
+            color: #3498db;
+            text-align: center;
+            font-size: 2.5em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        h2 {
+            color: #e74c3c;
+            font-size: 1.8em;
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 5px;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 10px;
+        }
+        ul li:before {
+            content: "•";
+            color: #3498db;
+            position: absolute;
+            left: 0;
+        }
+        pre {
+            background: #2c3e50;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: 'Courier New', Courier, monospace;
+            color: #ecf0f1;
+        }
+        code {
+            background: #34495e;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+        p {
+            margin: 10px 0;
+            font-size: 1.1em;
+        }
+        .thanks {
+            text-align: center;
+            font-size: 2em;
+            color: #2ecc71;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h1>C Language Fundamentals</h1>
+        <p>Presented by: Your Name<br>Date: September 17, 2025, 08:03 PM IST</p>
+    </div>
+
+    <div class="slide">
+        <h2>Slide 1: Role of the Main Function</h2>
+        <ul>
+            <li>The <code>main()</code> function is the entry point for the execution of a C program.</li>
+            <li>Every C program must have one <code>main()</code> function, which controls the overall flow.</li>
+            <li>Subdivided into two major sections:
+                <ul>
+                    <li><strong>Declaration section</strong>: Declares variables or constants used in the program.</li>
+                    <li><strong>Executable section</strong>: Contains the logic where the program is executed.</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <div class="slide">
+        <h2>Slide 2: Sections of the Main Function</h2>
+        <ul>
+            <li><strong>Declaration section</strong>: 
+                <ul>
+                    <li>Used to declare variables or constants utilized within the program.</li>
+                    <li>Sets the foundation by defining data for manipulation.</li>
+                </ul>
+            </li>
+            <li><strong>Executable section</strong>: 
+                <ul>
+                    <li>Contains core logic with instructions for actions (e.g., input/output, calculations).</li>
+                    <li>Enables the program to run as intended.</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <div class="slide">
+        <h2>Slide 3: Example of a Simple C Program</h2>
+        <pre><code>
+#include &lt;stdio.h&gt;
+int main() {
+    int i, k = 10;
+    printf("Enter i's value");
+    scanf("%d", &i);
+    return 0;
+}
+        </code></pre>
+        <p>Demonstrates a basic C program with a header file (<code>stdio.h</code>) for I/O, variable declaration, user input, and successful execution return.</p>
+    </div>
+
+    <div class="slide">
+        <h2>Slide 4: Characteristics/Advantages of C Language</h2>
+        <ul>
+            <li><strong>Simple & Efficient</strong>: 
+                <ul>
+                    <li>Easy-to-learn syntax, fast execution via direct compilation to machine code.</li>
+                </ul>
+            </li>
+            <li><strong>Portability</strong>: 
+                <ul>
+                    <li>Compilable on Linux and Windows with minimal or no changes.</li>
+                </ul>
+            </li>
+            <li><strong>Structured programming</strong>: 
+                <ul>
+                    <li>Encourages use of functions and modules for code organization.</li>
+                </ul>
+            </li>
+            <li><strong>Modularity</strong>: 
+                <ul>
+                    <li>Breaks large programs into manageable units for better organization and reusability.</li>
+                </ul>
+            </li>
+            <li><strong>Rich libraries</strong>: 
+                <ul>
+                    <li>Built-in libraries for tasks like mathematical operations and string manipulation.</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <div class="slide">
+        <h2>Slide 5: Different Sections in C Language</h2>
+        <ul>
+            <li><strong>Documentation section</strong>: 
+                <ul>
+                    <li>Provides information on purpose, functionality, creation/modification date, author.</li>
+                    <li>Comments ignored by compiler, aid users' understanding.</li>
+                </ul>
+            </li>
+            <li><strong>Link section</strong>: 
+                <ul>
+                    <li>Consists of header files (e.g., <code>stdio.h</code>) required for execution.</li>
+                    <li>Pre-processor directives (e.g., <code>#</code>) processed before compilation.</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <div class="slide">
+        <h2>Slide 6: Simplification of Coding with C</h2>
+        <ul>
+            <li>Simplifies coding by reducing the need to write code from scratch for common operations.</li>
+            <li>Offers benefits like:
+                <ul>
+                    <li>Fast execution due to direct compilation to machine code.</li>
+                    <li>Portability across platforms with minimal modification.</li>
+                    <li>Ability to break down complex programs into manageable units.</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <div class="slide">
+        <h2 class="thanks">Thank You!</h2>
+        <p>Questions? 
+            <br> Then Ask Your Teacher
+        </p>
+    </div>
+</body>
+</html>
